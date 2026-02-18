@@ -1,0 +1,1 @@
+# SeptinSehawatiBrPandiangan2400923-tugaspertemuan2
